@@ -16,10 +16,11 @@
 - Build: `cargo build --release`
 
 The binary hash matches the live 204 validator binary, so it is the tested
-artifact. The runtime, node, and pallet source files in the public tree match
-the private build tree 103/103 (SHA-256), including the GRANDPA authority-set
-hardfork support in `node/src/service.rs`. The public tree is the source of
-record for this binary.
+artifact. The runtime, node, and pallet source files in the public tree match the
+private build tree for logic (103/103 files before comment-only sanitization of
+`node/src/chain_spec.rs`), including the GRANDPA authority-set hardfork support
+in `node/src/service.rs`. The public tree is the source of record for this
+binary; comment-only changes do not alter behavior.
 
 ## Chain spec
 
