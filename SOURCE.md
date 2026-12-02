@@ -1,14 +1,30 @@
-# Source
+# Source provenance — spec 111 binary
 
-The spec 110 binary in the `spec110-20261130` release corresponds to:
+- Live runtime: **CoCo Mainnet spec 111**
+- Binary: `coco-node-spec111-linux-x86_64`
+- Binary SHA-256: `56b1bd29fc37d39c9e85255ad72810e41c8410cc4121158ec48aeef78a364154`
+- Runtime compact-compressed WASM SHA-256:
+  `ca9fd206e2c6b849921df437ace19e84f13be641ecac399e2107f4e750c8b4e7`
+- Runtime compact WASM SHA-256:
+  `4565d91d7a5b05858e82a38c6cecb02279d299fcc3968c4a9ecd023327ed9f44`
 
-- Public source: https://github.com/tehNate/coco-node/tree/spec110
-- Private source commit: `d05b7f5` ("Spec 110: authority rotation pallet,
-  runtime wiring, testnet build")
-- Runtime: `spec_version: 110`
-- Build: `cargo build --release` from the source branch
+## Source
 
-The `main` branch of `tehNate/coco-node` is spec 111 and is **not** deployed to
-mainnet. Do not confuse the two branches.
+- Public source: https://github.com/tehNate/coco-node/tree/main
+- Public source commit at publication: `0880618`
+- Build workspace: CoCo monorepo `coco-substrate`, commit `75c2263`
+- Build: `cargo build --release`
 
-License: AGPL-3.0. See `LICENSE`.
+The binary hash matches the live 204 validator binary, so it is the tested
+artifact. The runtime, node, and pallet source files in the public tree match
+the private build tree 103/103 (SHA-256), including the GRANDPA authority-set
+hardfork support in `node/src/service.rs`. The public tree is the source of
+record for this binary.
+
+## Chain spec
+
+- `mainnet-spec.json` is generated from the live raw genesis with only the
+  `bootNodes` field replaced by the two public bootnodes.
+- Genesis hash:
+  `0xb5fa1bef946096bd2cf814d3a284702583b248f4db8d8d1e13dc027239dd0e2f`
+- Changing `bootNodes` does not change the genesis hash.

@@ -1,0 +1,9 @@
+.env
+.env.*
+*.jks
+*.keystore
+*.pem
+*.key
+*seed*
+*secret*
+*.log
