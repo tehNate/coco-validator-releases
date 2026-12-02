@@ -6,7 +6,7 @@ CoCo validator binaries, chain spec, and checksums.
 
 - Release: `spec111-20261202`
 - Binary: `coco-node-spec111-linux-x86_64`
-- Chain spec: `mainnet-spec.json` (spec 111 genesis, public bootnodes)
+- Chain spec: `mainnet-spec.json` (mainnet genesis; syncs on-chain to spec 111, public bootnodes)
 - Binary SHA-256: `56b1bd29fc37d39c9e85255ad72810e41c8410cc4121158ec48aeef78a364154`
 - Chain spec SHA-256: `d8e2644e5e693ff6e3dbbcfc1c3d47fab3e9b2710e3b71f6d11d9b227ec4a2e5`
 - Runtime: **spec 111**

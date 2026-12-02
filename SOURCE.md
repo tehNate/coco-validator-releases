@@ -23,6 +23,7 @@ record for this binary.
 
 ## Chain spec
 
+- The genesis runtime is spec 104; live head is spec 111 after on-chain runtime upgrades.
 - `mainnet-spec.json` is generated from the live raw genesis with only the
   `bootNodes` field replaced by the two public bootnodes.
 - Genesis hash:
